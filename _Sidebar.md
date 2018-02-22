@@ -1,6 +1,6 @@
 ### Introduction
 1. [What is Wagerr?](https://github.com/wagerr/wagerr/wiki/What-is-Wagerr%3F)
-2. License
+2. [License](https://github.com/wagerr/wagerr/wiki/License)
 
 ### Installing and running a node
 1. [Backup & restore](https://github.com/wagerr/wagerr/wiki/Backup-&-restore)
