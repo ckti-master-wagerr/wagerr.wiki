@@ -1,5 +1,5 @@
 ### Introduction
-1. What is Wagerr?
+1. [What is Wagerr?](https://github.com/wagerr/wagerr/wiki/What-is-Wagerr%3F)
 2. License
 
 ### Installing and running a node
