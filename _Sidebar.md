@@ -1,3 +1,7 @@
+### Introduction
+1. What is Wagerr?
+2. License
+
 ### Installing and running a node
 1. [Backup & restore](https://github.com/wagerr/wagerr/wiki/Backup-&-restore)
 2. [Setting up a masternode](https://github.com/wagerr/wagerr/wiki/Setting-up-a-masternode)
