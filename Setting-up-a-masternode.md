@@ -31,7 +31,7 @@ Setting up a masternode
 ### Step 1: Turn off zeromint in your local wallet
 
 1.  Shutdown your wallet
-2.  Go to your [data directory]() and edit wagerr.conf
+2.  Go to your [data directory](https://github.com/wagerr/wagerr/wiki/Backup-&-restore#data-directory) and edit wagerr.conf
 3.  Add the following line, save and start your wallet again:
 
 ```
@@ -78,7 +78,7 @@ masternode outputs
 ### Step 6: Configure the masternode on your local wallet
 
 1.  Shutdown your wallet
-2.  Go to your [data directory]() and add the following line to masternode.conf:
+2.  Go to your [data directory](https://github.com/wagerr/wagerr/wiki/Backup-&-restore#data-directory) and add the following line to masternode.conf:
 
 ```
 <Name of your masternode> <IP address of your remote wallet>:55002 <The privkey from Step 2> <The txhash from Step 5> <The outputidx from Step 5>
@@ -115,7 +115,7 @@ cd wagerr-1.4.32.4/bin
 
 ### Step 8: Configure the masternode on your remote wallet
 
-1.  Go to your [data directory]() and edit wagerr.conf
+1.  Go to your [data directory](https://github.com/wagerr/wagerr/wiki/Backup-&-restore#data-directory) and edit wagerr.conf
 2.  Add the following lines:
 
 ```
@@ -205,7 +205,7 @@ Stop running a masternode
 ### Step 2: Remove the masternode configuration from your local wallet
 
 1.  Shutdown your wallet
-2.  Go to your [data directory]() and remove the line that was created in
+2.  Go to your [data directory](https://github.com/wagerr/wagerr/wiki/Backup-&-restore#data-directory) and remove the line that was created in
 Step 6 from your masternode.conf
 3.  Start your wallet again
 4.  Your 25,000 WGR will now be unlocked
