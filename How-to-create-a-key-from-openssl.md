@@ -79,7 +79,7 @@ run in terminal `mit-scheme`
    (extractdigits input '()))
 ```
 
-### Insert now your private key with prefix and checksum, hash which we determined above)
+### Insert now your private key with prefix and checksum, hash which we determined above
 
 `(base58check #xC72b74257012b64a1ddeaeda2413b2cf1e8916f9798598a515078f76c3f67d06788957e8e2)`
 
