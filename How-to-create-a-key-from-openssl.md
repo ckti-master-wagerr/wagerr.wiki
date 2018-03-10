@@ -1,15 +1,15 @@
-### Create your key
+### Create your openssl key
 
 ```
 openssl ecparam -genkey -name secp256k1 -out somekey.pem
 openssl ec -in somekey.pem -text > somekey.hex
 ```
 
-### show your key
+#### show your key
 
 `cat somekey.hex`
 
-### it shows you something like that:
+#### it shows you something like that:
 
 ```
 ~ $ cat somekey.hex
@@ -35,22 +35,22 @@ Z9xN0AvTqdQMonPyXXKzO6oEXEhXsQ==
 **!!! PLEASE DO NOT USE THIS KEY FOR SENDING OR RECEIVING ANY FUNDS, CREATE YOUR OWN !!!**
 
 
-### Take private and public part and remove all other sings:
+#### Take private and public part and remove all other signs:
 
 #### Private key: 
 
 `2b74257012b64a1ddeaeda2413b2cf1e8916f9798598a515078f76c3f67d0678`
 
 
-#### Public key
+##### Public key
 
 `046a283be47c947a24aeca330a6a0d446edb0a92d26796f643ad49107119d99b9bdf76bf31b93b85aa84f067dc4dd00bd3a9d40ca273f25d72b33baa045c4857b1`
 
-### Add prefix byte (for wagerr main net it is C7) to your private key
+#### Add prefix byte (for wagerr main net it is C7) to your private key
 
 `C7 2b74257012b64a1ddeaeda2413b2cf1e8916f9798598a515078f76c3f67d0678`
 
-### double sha it
+#### double sha it
 
 ```
 echo C72b74257012b64a1ddeaeda2413b2cf1e8916f9798598a515078f76c3f67d0678 | xxd -r -p > temp
@@ -61,15 +61,17 @@ openssl dgst -sha256 temp2
 SHA256(temp2)= 8957e8e264eca431b445b0ae8fa9b197c0445d0e8fc6b0dc83c49edff702cd09
 ```
 
-### Append the Checksum bytes to the prefix-extended key (thats your private key with prefix byte) (first 4 bytes of second temp2 hash is the checksum)
+#### Append the Checksum bytes to the prefix-extended key (thats your private key with prefix byte) (first 4 bytes of second temp2 hash is the checksum)
 
 `C7 2b74257012b64a1ddeaeda2413b2cf1e8916f9798598a515078f76c3f67d0678 8957e8e2`
 
-### run mit scheme to get your WIF key for your wallet (if you dont have it installed, run `sudo apt-get install mit-scheme`)
+### Get your WIF key
+
+#### run mit scheme to get your WIF key for your wallet (if you dont have it installed, run `sudo apt-get install mit-scheme`)
 
 run in terminal `mit-scheme`
 
-### paste this code into your terminal where you started mit-scheme (its a function)
+#### paste this code into your terminal where you started mit-scheme (its a function)
 
 ```
 (define (base58check input)
@@ -81,11 +83,11 @@ run in terminal `mit-scheme`
    (extractdigits input '()))
 ```
 
-### Insert now your private key with prefix and checksum, hash which we determined above
+#### Insert now your private key with prefix and checksum, hash which we determined above
 
 `(base58check #xC72b74257012b64a1ddeaeda2413b2cf1e8916f9798598a515078f76c3f67d06788957e8e2)`
 
-### This is now private key for wagerr which is calculated from openssl private key. The result is:
+#### This is now private key for wagerr (WIF-Key) which is calculated from openssl private key. The result is:
 
 `;Value 13: "7gAH5C7oNDBgrD6jSS6L31Bew66hDt86pBA3vTHHp1s8pbY8b7w"`
 
@@ -113,4 +115,4 @@ Result:
 }
 ```
 
-If address is valid, then you may start using it for deposit/withrawals
+If address is valid, then you may start using it for deposit/withrawals. You can verify also the `pubkey` value if it matches public key from your `somekey.hex`.
