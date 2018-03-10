@@ -1,7 +1,9 @@
 ### Create your key
 
+```
 openssl ecparam -genkey -name secp256k1 -out somekey.pem
 openssl ec -in somekey.pem -text > somekey.hex
+```
 
 ### show your key
 
