@@ -99,11 +99,11 @@ running the following commands:
 cd ~
 # Download the latest version from the Wagerr GitHub repository (update this to
 # the latest version)
-wget https://github.com/wagerr/wagerr/releases/download/v1.4.32.4/wagerr-1.4.32.4-x86_64-linux-gnu.tar.gz
+wget https://github.com/wagerr/wagerr/releases/download/1.5.0/wagerr-1.5.0-x86_64-linux-gnu.tar.gz
 # Unzip and extract 
-tar -zxvf wagerr-1.4.32.4-x86_64-linux-gnu.tar.gz
+tar -zxvf wagerr-1.5.0-x86_64-linux-gnu.tar.gz
 # Go to your Wagerr bin directory
-cd wagerr-1.4.32.4/bin
+cd wagerr-1.5.0/bin
 # Note: If this is the first time running the wallet in the VPS, you’ll need to  to start the wallet 
 ./wagerrd &
 # Stop the wallet after it initialises
