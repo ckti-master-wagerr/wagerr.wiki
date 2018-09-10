@@ -7,9 +7,9 @@ Follow the steps as below to update your version:
 
 Backup the wallet.dat file / private keys (recommended)<br>
 
-End the current wagerr daemon process `./wagerr-cli stop`<br>
-Remove old wgr directory `rm -rf wagerr`<br>
-Clone Wagerr repo: `git clone https://github.com/wagerr/wagerr`<br>
+End the current wagerr daemon process `./wagerr-cli stop`<br><br>
+Remove old wgr directory `rm -rf wagerr`<br><br>
+Clone Wagerr repo: `git clone https://github.com/wagerr/wagerr`<br><br>
 Enter the wagerr directory `cd wagerr`<br>
 
 Enter the following to begin the compilation process<br>
