@@ -99,7 +99,7 @@ running the following commands:
 cd ~
 # Download the latest version from the Wagerr GitHub repository (update this to
 # the latest version)
-wget https://github.com/wagerr/wagerr/releases/download/2.0.0/wagerr-2.0.0-x86_64-linux-gnu.tar.gz
+wget https://github.com/wagerr/wagerr/releases/download/v2.0.0/wagerr-2.0.0-x86_64-linux-gnu.tar.gz
 # Unzip and extract 
 tar -zxvf wagerr-2.0.0-x86_64-linux-gnu.tar.gz
 # Go to your Wagerr bin directory
