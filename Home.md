@@ -8,7 +8,7 @@
 
 **Below are linked WGR help centre articles from [https://wagerr.zendesk.com/hc/en-us](https://wagerr.zendesk.com/hc/en-us)**
 
-*[Getting Started: Wagerr Qt desktop wallet setup guide](https://wagerr.zendesk.com/hc/en-us/articles/360022120711-Getting-Started-Wagerr-Qt-desktop-wallet-setup-guide)
+* [Getting Started: Wagerr Qt desktop wallet setup guide](https://wagerr.zendesk.com/hc/en-us/articles/360022120711-Getting-Started-Wagerr-Qt-desktop-wallet-setup-guide)
 
 * [How to use the WGR wallet client coin control](https://wagerr.zendesk.com/hc/en-us/articles/360022387312-How-to-use-the-WGR-wallet-client-coin-control)
 
