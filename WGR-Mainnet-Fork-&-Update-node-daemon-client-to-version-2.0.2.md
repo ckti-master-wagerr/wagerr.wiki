@@ -4,7 +4,6 @@ With the release of version 2.0.0 of the client, daemon versions on the network 
 
 Follow the steps as below to update your version:
 
-
 Backup the wallet.dat file / private keys (recommended)<br>
 
 End the current wagerr daemon process `./wagerr-cli stop`<br><br>
