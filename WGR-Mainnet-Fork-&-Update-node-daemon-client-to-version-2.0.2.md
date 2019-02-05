@@ -2,7 +2,7 @@ Occasionally on the WGR coin network, it is necessary to update the clients (wal
 
 With the release of version 2.0.0 of the client, daemon versions on the network need updating*
 
-Follow the steps as below to update your version:
+Follow the steps as below to update your version to the latest on GitHub (being version 2.0.2):
 
 Backup the wallet.dat file / private keys (recommended)<br>
 
