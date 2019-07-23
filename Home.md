@@ -2,9 +2,7 @@
 
 "The future of betting belongs on the blockchain."
 
-**UPDATE your clients and wallets to version 2.0.0 and above**
-
-[Mainnet-Fork---Update-node-daemon-client-to-version-2.0.0](Mainnet-Fork---Update-node-daemon-client-to-version-2.0.0)
+**MANDATORY - Update your clients and wallets to version 3.0.0 for the WGR intentional fork.**
 
 **Below are linked WGR help centre articles from [https://wagerr.zendesk.com/hc/en-us](https://wagerr.zendesk.com/hc/en-us)**
 
