@@ -8,9 +8,9 @@
 
 * [Getting Started: Wagerr Qt desktop wallet setup guide](https://wagerr.zendesk.com/hc/en-us/articles/360022120711-Getting-Started-Wagerr-Qt-desktop-wallet-setup-guide)
 
-* [How to use the WGR wallet client coin control](https://wagerr.zendesk.com/hc/en-us/articles/360022387312-How-to-use-the-WGR-wallet-client-coin-control)
+* [What is an intentional ‘blockchain fork’ and why are they needed?](https://wagerr.zendesk.com/hc/en-us/articles/360030971032-What-is-an-intentional-blockchain-fork-and-why-are-they-needed-)
 
-* [How to Swap from Waves to Wagerr Mainnet](https://wagerr.zendesk.com/hc/en-us/articles/360001026091-How-to-Swap-from-Waves-to-Wagerr-Mainnet)
+* [How to use the WGR wallet client coin control](https://wagerr.zendesk.com/hc/en-us/articles/360022387312-How-to-use-the-WGR-wallet-client-coin-control)
 
 * [How to: Enable WGR Addnodes for connections](https://wagerr.zendesk.com/hc/en-us/articles/360016454792-How-to-Enable-WGR-Addnodes-for-connections)
 
@@ -25,6 +25,8 @@
 * [How to convert (Zerocoin) zWGR to WGR in QT wallet](https://wagerr.zendesk.com/hc/en-us/articles/360001144831-How-to-convert-Zerocoin-zWGR-to-WGR-in-QT-wallet)
 
 * [How to disable zWGR Automint (zerocoin)](https://wagerr.zendesk.com/hc/en-us/articles/360001091811-How-to-disable-zWGR-Automint-zerocoin-)
+
+* [How to Swap from Waves to Wagerr Mainnet](https://wagerr.zendesk.com/hc/en-us/articles/360001026091-How-to-Swap-from-Waves-to-Wagerr-Mainnet)
 
 * [Wagerr remote Masternode guide](https://wagerr.zendesk.com/hc/en-us/articles/360001067912-Wagerr-remote-Masternode-guide)
 
