@@ -41,7 +41,7 @@ enablezeromint=0
 2.  Type the following command (this will be the masternode privkey, which we’ll use  later in the setup):
 
 ```
-masternode genkey
+createmasternodekey
 ```
 
 *Write the response down somewhere safe.*
@@ -67,7 +67,7 @@ Still in the local wallet, send 25,000 WGR to the masternode address we just gen
 2.  Type the following command (This gets the proof of transaction of sending 25,000):
 
 ```
-masternode outputs
+getmasternodeoutputs
 ```
 
 *Write the response down somewhere safe.*
@@ -99,10 +99,10 @@ running the following commands:
 cd ~
 # Download the latest version from the Wagerr GitHub repository (update this to
 # the latest version)
-wget https://github.com/wagerr/wagerr/releases/download/v3.0.0/wagerr-3.0.0-x86_64-linux-gnu.tar.gz
-tar -zxvf wagerr-3.0.0-x86_64-linux-gnu.tar.gz
+wget https://github.com/wagerr/wagerr/releases/download/v4.0.0/wagerr-4.0.0-x86_64-linux-gnu.tar.gz
+tar -zxvf wagerr-4.0.0-x86_64-linux-gnu.tar.gz
 # Go to your Wagerr bin directory
-cd wagerr-3.0.0/bin
+cd wagerr-4.0.0/bin
 # Note: If this is the first time running the wallet in the VPS, you’ll need to start the wallet 
 ./wagerrd &
 # Stop the wallet after it initialises
@@ -167,7 +167,7 @@ It is important you follow the steps in the exact order.
 6.  Use the following command on your **remote wallet** to check status:
 
     ```
-    ./wagerr-cli masternode status
+    ./wagerr-cli getmasternodestatus
     ```
 
     You should see something like:
